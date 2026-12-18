@@ -4,13 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>発声練習サポート</title>
+<meta name="theme-color" content="#1b1b1b">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%234b1f78%22/%3E%3Crect x=%2211%22 y=%2224%22 width=%226%22 height=%2216%22 rx=%223%22 fill=%22%23fff%22/%3E%3Crect x=%2220%22 y=%2217%22 width=%226%22 height=%2230%22 rx=%223%22 fill=%22%23fff%22/%3E%3Crect x=%2229%22 y=%2210%22 width=%226%22 height=%2244%22 rx=%223%22 fill=%22%23d6bdf5%22/%3E%3Crect x=%2238%22 y=%2219%22 width=%226%22 height=%2226%22 rx=%223%22 fill=%22%23fff%22/%3E%3Crect x=%2247%22 y=%2225%22 width=%226%22 height=%2214%22 rx=%223%22 fill=%22%23fff%22/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
 <style>
 :root{color-scheme:dark;--bg:#1b1b1b;--panel:#252525;--ink:#f2f2f2;--sub:#9a9a9a;--line:#383838;--accent:#4b1f78;--accent2:#a77be0;--ok:#4cc98a;--warn:#e5a33a;--bad:#e8695c}
 *{box-sizing:border-box}
 html,body{height:100%;margin:0}
 body{height:100vh;height:100dvh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font-family:"Helvetica Neue","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;font-size:16px;line-height:1.55}
 [hidden]{display:none!important}
-header{padding:calc(10px + env(safe-area-inset-top)) 16px 4px;text-align:center;font-weight:700;letter-spacing:.12em}
+header{display:flex;align-items:center;justify-content:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 16px 4px;text-align:center;font-weight:700;letter-spacing:.12em}
 main{flex:1;min-height:0;overflow:auto;width:100%;max-width:1100px;margin:0 auto;padding:4px 16px 8px}
 button{font:inherit;color:inherit;border:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .view{display:none}
@@ -41,18 +44,40 @@ canvas{display:block;width:100%;background:#111;border-radius:10px}
 #status.error{color:var(--bad);font-weight:700}
 h2{font-size:.95rem;margin:4px 0 8px}
 .small{font-size:.75rem;color:var(--sub);font-weight:400}
-.metrics{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:8px}
-.metric{background:var(--panel);border-radius:10px;padding:6px 10px;font-size:.75rem;color:var(--sub)}
-.metric b{display:block;font-size:1.15rem;color:var(--ink)}
+.overview{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:10px}
+.overview div{background:var(--panel);border-radius:10px;padding:6px 8px;text-align:center;font-size:.7rem;color:var(--sub)}
+.overview b{display:block;font-size:1.05rem;color:var(--ink)}
+.mgroup{background:var(--panel);border-radius:12px;padding:8px 12px 4px;margin-bottom:8px}
+.mhead{display:flex;justify-content:space-between;align-items:center;padding-bottom:4px;border-bottom:1px solid var(--line)}
+.mhead h3{font-size:.9rem;margin:0}
+.chip{font-size:.7rem;font-weight:700;padding:1px 10px;border-radius:999px;border:1px solid currentColor}
+.mrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid #2f2f2f}
+.mrow:last-child{border-bottom:0}
+.mname{font-size:.85rem}
+.mnote{font-size:.68rem;color:var(--sub)}
+.mrow b{font-size:1.05rem;white-space:nowrap}
+.good{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}.none{color:var(--ink)}
 .empty{color:var(--sub);text-align:center;margin-top:24px}
-.advice{background:var(--panel);border-radius:12px;padding:10px 12px;margin-bottom:8px}
-.tag{font-size:.72rem;font-weight:700;color:var(--warn)}
-.good .tag{color:var(--ok)}
+.sumbar{display:flex;gap:8px;margin-bottom:10px;font-size:.8rem;color:var(--sub)}
+.sumbar span{background:var(--panel);border-radius:999px;padding:3px 12px}
+.sumbar b{font-size:1rem}
+.advice{display:grid;grid-template-columns:28px 1fr;gap:4px 10px;background:var(--panel);border-radius:12px;padding:10px 12px;margin-bottom:8px;border-left:4px solid var(--warn)}
+.advice.first{border-left-color:var(--bad);background:#2b2222}
+.advice.ok{border-left-color:var(--ok)}
+.num{grid-row:1/4;width:26px;height:26px;border-radius:50%;background:#111;color:var(--ink);font-size:.8rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+.ahead{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.area{font-size:.68rem;font-weight:700;color:var(--accent2);border:1px solid var(--accent2);border-radius:999px;padding:0 8px}
 .advice h3{font-size:.95rem;margin:0}
-.advice p{font-size:.83rem;margin:2px 0 0;color:#c8c8c8}
+.advice p{font-size:.82rem;margin:0;color:#c8c8c8}
+.advice .prac{color:var(--ink)}
+.advice .prac b{color:var(--accent2);margin-right:6px}
+.advice.first h3{font-size:1.02rem}
+.goodlist{background:var(--panel);border-radius:12px;padding:8px 12px;margin-bottom:8px;font-size:.85rem}
+.goodlist h3{font-size:.8rem;color:var(--ok);margin:0 0 2px}
+.goodlist div{padding:2px 0}
 details.more summary{color:var(--accent2);font-size:.85rem;padding:4px 0;cursor:pointer}
 #aiText{font-size:.9rem}
-#aiText h3{font-size:.95rem;margin:8px 0 2px}
+#aiText h3{font-size:.95rem;margin:12px 0 2px;color:var(--accent2);border-left:3px solid var(--accent2);padding-left:8px}
 #aiText p{margin:4px 0}
 .secondary{background:var(--panel);border-radius:999px;padding:8px 18px;font-size:.85rem;margin-top:6px}
 #v-config{max-width:600px;margin:0 auto}
@@ -90,10 +115,11 @@ nav{grid-template-columns:repeat(5,1fr)}
 .keys{background:var(--panel);border-radius:12px;padding:10px 12px;margin-bottom:14px;display:grid;gap:8px}
 select{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#111;color:var(--ink)}
 .keys .secondary{margin-top:0;background:#111;border:1px solid var(--line);min-width:88px}
+.logo{width:26px;height:26px;flex:none}
 </style>
 </head>
 <body data-tab="home">
-<header>発声練習サポート</header>
+<header><svg class="logo" aria-hidden="true" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#4b1f78"/><rect x="11" y="24" width="6" height="16" rx="3" fill="#fff"/><rect x="20" y="17" width="6" height="30" rx="3" fill="#fff"/><rect x="29" y="10" width="6" height="44" rx="3" fill="#d6bdf5"/><rect x="38" y="19" width="6" height="26" rx="3" fill="#fff"/><rect x="47" y="25" width="6" height="14" rx="3" fill="#fff"/></svg>発声練習サポート</header>
 <main>
   <section class="view" id="v-home">
     <div class="dial">
@@ -195,6 +221,9 @@ select{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);bo
       <label>モデル名<input type="text" id="model" value="gemini-flash-latest" autocapitalize="off" spellcheck="false"></label>
       <label>練習内容のメモ（任意）<input type="text" id="memo" placeholder="例：母音アで上行形の発声"></label>
     </div>
+    <label><input type="checkbox" id="agc"> 自動音量調整（音割れしやすい端末向け）
+      <span class="small">オンにすると、大きな声で音量が自動で下がり、音割れしにくくなります。声量の分析は不正確になります。次の録音から有効です。</span>
+    </label>
     <label>無音とみなす音量：<span id="gateVal">-50</span> dB
       <input type="range" id="gate" min="-70" max="-25" value="-50">
       <span class="small">周囲の雑音を拾うときは右へ動かします。</span>
@@ -252,7 +281,7 @@ async function start() {
     ctx = new AC();                 // ボタン操作の中で生成（iOS対策）
     const resumed = ctx.resume();
     setStatus("マイクの使用を許可してください…");
-    stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
+    stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: $("agc").checked } });
     await resumed;
     if (ctx.state !== "running") await ctx.resume();
     const source = ctx.createMediaStreamSource(stream);
@@ -372,18 +401,20 @@ function analyse() {
   const db = 20 * Math.log10(Math.sqrt(sq / 1536) || 1e-6);
   const t = (performance.now() - audio.t0) / 1000;
   const a4 = +$("a4").value;
-  const frame = { t, db, midi: null, clip: peak > 0.98 };
+  const frame = { t, db, midi: null, clip: peak >= 0.97 };
   let f0 = null;
   if (db > +$("gate").value) f0 = detectPitch(time, ctx.sampleRate);
   if (f0) {
     frame.midi = 69 + 12 * Math.log2(f0 / a4);
-    Object.assign(frame, spectrumFeatures(f0));
+    if (!frame.clip) Object.assign(frame, spectrumFeatures(f0));   // 音割れ中は倍音が偽の値になるため除外
   }
   frames.push(frame);
 
   $("level").style.width = Math.max(0, Math.min(100, (db + 70) / 70 * 100)) + "%";
-  $("level").style.background = peak > 0.98 ? "var(--bad)" : "var(--ok)";
-  $("db").textContent = db.toFixed(0) + " dBFS" + (peak > 0.98 ? "（音割れ：マイクを離してください）" : "");
+  if (frame.clip) audio.clipUntil = now + 1500;
+  const clipping = now < (audio.clipUntil || 0);
+  $("level").style.background = clipping ? "var(--bad)" : "var(--ok)";
+  $("db").textContent = db.toFixed(0) + " dBFS" + (clipping ? "（音割れ）" : "");
 
   // 表示は直近5回の中央値でちらつきを抑える
   const r = audio.recent;
@@ -400,7 +431,8 @@ function analyse() {
   } else {
     $("needle").style.opacity = .3;
   }
-  setStatus("録音中… " + Math.floor(t / 60) + "分" + String(Math.floor(t % 60)).padStart(2, "0") + "秒");
+  if (clipping) setStatus("音割れしています。マイクを口から離すか、入力音量を下げてください。", true);
+  else setStatus("録音中… " + Math.floor(t / 60) + "分" + String(Math.floor(t % 60)).padStart(2, "0") + "秒");
 }
 
 function fitCanvas(cv) {
@@ -522,6 +554,7 @@ function summarize(all) {
       return { attack: reach ? reach.t - p[0].t : 0, decay: mid - median(tail.map(f => f.db)), level: mid, sd: std(p.slice(n >> 3, n - (n >> 3)).map(f => f.db)) };
     });
 
+  const clean = voiced.filter(f => f.over !== undefined);
   const sungDb = all.filter(f => f.db > gate).map(f => f.db);
   const has = v => v.length > 0;
   const drifts = notes.filter(n => n.drift !== null).map(n => n.drift);
@@ -542,28 +575,52 @@ function summarize(all) {
     volumeSd: has(phrases) ? mean(phrases.map(p => p.sd)) : null,
     levelSpread: phrases.length >= 3 ? std(phrases.map(p => p.level)) : null,
     avgDb: mean(sungDb),
-    overtone: mean(voiced.map(f => f.over)),
-    brightness: median(voiced.map(f => f.hi)),
+    overtone: clean.length ? mean(clean.map(f => f.over)) : null,
+    brightness: clean.length ? median(clean.map(f => f.hi)) : null,
     clipRate: all.filter(f => f.clip).length / all.length * 100
   };
 }
 
 const fmt = (v, unit, d = 0, sign = false) => v === null ? "—" : (sign && v > 0 ? "+" : "") + v.toFixed(d) + unit;
 
-function showMetrics(s) {
-  const items = [
-    ["平均ピッチのズレ", fmt(s.avgCents, " cent", 0, true)],
-    ["音の揺れ（標準偏差）", fmt(s.pitchSd, " cent")],
-    ["のばした音の上下", fmt(s.longToneDrift, " cent", 0, true)],
-    ["全体の音程の推移", fmt(s.sessionDrift, " cent", 0, true)],
-    ["出だしの立ち上がり", fmt(s.attackSec, " 秒", 2)],
-    ["語尾の音量低下", fmt(s.endDecayDb, " dB", 1)],
-    ["倍音の割合", fmt(s.overtone, " %")],
-    ["明るさ（高域/低域）", fmt(s.brightness, " dB", 1, true)],
-    ["検出した音域", s.range],
-    ["歌唱時間／フレーズ", s.voicedSeconds.toFixed(0) + "秒／" + s.phraseCount]
+const LABEL = { good: "良好", warn: "注意", bad: "要改善" };
+const RANK = { none: 0, good: 1, warn: 2, bad: 3 };
+const near = (v, g, w) => v === null ? "none" : Math.abs(v) <= g ? "good" : Math.abs(v) <= w ? "warn" : "bad";
+const small = (v, g, w) => v === null ? "none" : v <= g ? "good" : v <= w ? "warn" : "bad";
+const large = (v, g, w) => v === null ? "none" : v >= g ? "good" : v >= w ? "warn" : "bad";
+
+function metricGroups(s) {
+  const ld = s.longToneDrift;
+  return [
+    { name: "音程", rows: [
+      ["平均ピッチのズレ", fmt(s.avgCents, " cent", 0, true), near(s.avgCents, 10, 15), "目安 ±10 cent以内"],
+      ["音の揺れ", fmt(s.pitchSd, " cent"), small(s.pitchSd, 15, 22), "目安 15 cent以下"],
+      ["のばした音の上下", fmt(ld, " cent", 0, true), ld === null ? "none" : ld < -10 || ld > 12 ? "bad" : Math.abs(ld) <= 6 ? "good" : "warn", "目安 ±6 cent以内"],
+      ["全体の音程の推移", fmt(s.sessionDrift, " cent", 0, true), large(s.sessionDrift, -8, -15), "下がっていないか（-8 cent以上）"],
+      ["出だしのズレ", fmt(s.scoop, " cent", 0, true), large(s.scoop, -10, -20), "下から入っていないか（-10 cent以上）"]
+    ] },
+    { name: "声量", rows: [
+      ["出だしの立ち上がり", fmt(s.attackSec, " 秒", 2), small(s.attackSec, 0.2, 0.35), "目安 0.2秒以内"],
+      ["立ち上がりのばらつき", fmt(s.attackSpread, " 秒", 2), small(s.attackSpread, 0.1, 0.2), "入りがそろっているか（0.1秒以内）"],
+      ["語尾の音量低下", fmt(s.endDecayDb, " dB", 1), small(s.endDecayDb, 2.5, 5), "目安 2.5 dB以内（意図した減衰は除く）"],
+      ["フレーズ内の音量の揺れ", fmt(s.volumeSd, " dB", 1), small(s.volumeSd, 3.5, 5), "目安 3.5 dB以内"]
+    ] },
+    { name: "響き", rows: [
+      ["明るさ（高域/低域）", fmt(s.brightness, " dB", 1, true), large(s.brightness, -10, -20), "-10 dB以上で明るく通る"],
+      ["倍音の割合", fmt(s.overtone, " %"), "none", "参考値（母音で変わります）"],
+      ["音割れ", fmt(s.clipRate, " %", 1), small(s.clipRate, 0.5, 1), "目安 0.5 %以下（多いと分析がずれます）"]
+    ] }
   ];
-  $("metrics").innerHTML = items.map(([k, v]) => `<div class="metric"><span>${k}</span><b>${v}</b></div>`).join("");
+}
+
+function showMetrics(s) {
+  const ov = [["音域", s.range], ["歌唱時間", s.voicedSeconds.toFixed(0) + "秒"], ["フレーズ数", s.phraseCount]];
+  $("metrics").innerHTML = `<div class="overview">${ov.map(([k, v]) => `<div>${k}<b>${v}</b></div>`).join("")}</div>` +
+    metricGroups(s).map(g => {
+      const worst = g.rows.map(r => r[2]).reduce((a, b) => RANK[b] > RANK[a] ? b : a, "none");
+      return `<div class="mgroup"><div class="mhead"><h3>${g.name}</h3>${worst === "none" ? "" : `<span class="chip ${worst}">${LABEL[worst]}</span>`}</div>` +
+        g.rows.map(([k, v, st, note]) => `<div class="mrow"><div><div class="mname">${k}</div><div class="mnote">${note}</div></div><b class="${st}">${v}</b></div>`).join("") + `</div>`;
+    }).join("");
 }
 
 function drawHistory() {
@@ -584,7 +641,8 @@ function drawHistory() {
 /* ---------- モードA：ルールベース ---------- */
 function ruleAdvice(s) {
   const out = [];
-  const add = (good, title, text, practice) => out.push({ good, title, text, practice });
+  const areaOf = t => /課題/.test(t) ? "総合" : /音割れ/.test(t) ? "録音" : /アタック|声量|息|語尾/.test(t) ? "声量" : /こもり|響き/.test(t) ? "響き" : "音程";
+  const add = (good, title, text, practice) => out.push({ good, title, text, practice, area: areaOf(title) });
 
   if (s.highCents !== null && s.highCents < -10 && s.highCents < s.lowCents - 6)
     add(false, "高音域でピッチがぶら下がり気味です", `高い音が平均 ${Math.abs(s.highCents).toFixed(0)} セント低めです。`, "喉で押し上げず、上あごの奥を開けて「上から音に乗る」意識で、半音ずつ上げる練習をしましょう。");
@@ -608,10 +666,10 @@ function ruleAdvice(s) {
     add(false, "フレーズ内の声量が不安定です", "音量の波が大きめです。", "一定の息の速さを保つリップロールを取り入れましょう。");
   if (s.brightness < -20)
     add(false, "声がこもり気味です", "高い倍音が少なめです（ウやオの母音では自然に低く出ます）。", "頬を軽く上げ、「ニャー」「ネイ」で響きを前に集めてから「ア」につなげましょう。");
-  else if (s.brightness > -10)
+  else if (s.brightness !== null && s.brightness > -10)
     add(true, "明るくよく通る響きです", "高い倍音が豊かに出ています。", "硬くならないよう、喉の奥の空間を保ったまま維持しましょう。");
   if (s.clipRate > 1)
-    add(false, "録音が音割れしています", "分析の精度が落ちています。", "マイクをもう少し離して録り直しましょう。");
+    add(false, "録音が音割れしています", "音割れた部分の倍音は分析から除いていますが、精度が落ちています。", "マイクを口から離すか、端末の入力音量を下げて録り直しましょう。改善しない場合は、設定の「自動音量調整」をオンにしてください。");
   if (Math.abs(s.avgCents) <= 10 && s.pitchSd <= 15)
     add(true, "音程がよく安定しています", "狙った音に高い精度で当たっています。", "次は強弱をつけても同じ音程を保てるか挑戦しましょう。");
   if (s.endDecayDb !== null && s.endDecayDb <= 2.5)
@@ -624,11 +682,12 @@ function ruleAdvice(s) {
 function showRules(s) {
   const all = ruleAdvice(s);
   const bad = all.filter(a => !a.good), good = all.filter(a => a.good);
-  const main = [...bad.slice(0, 3), ...good.slice(0, 1)];
-  const rest = all.filter(a => !main.includes(a));
-  const item = a => `<div class="advice${a.good ? " good" : ""}"><span class="tag">${a.good ? "良好" : "改善"}</span><div><h3>${a.title}</h3><p>${a.practice}</p></div></div>`;
-  $("adviceList").innerHTML = main.map(item).join("") +
-    (rest.length ? `<details class="more"><summary>ほか${rest.length}件</summary>${rest.map(item).join("")}</details>` : "");
+  const card = (a, i) => `<div class="advice${i === 0 ? " first" : ""}"><span class="num">${i + 1}</span><div class="ahead"><span class="area">${a.area}</span><h3>${a.title}</h3></div><p>${a.text}</p><p class="prac"><b>練習</b>${a.practice}</p></div>`;
+  let html = `<div class="sumbar"><span>改善ポイント <b class="${bad.length ? "bad" : "good"}">${bad.length}</b></span><span>できていること <b class="good">${good.length}</b></span></div>`;
+  if (bad.length) html += `<h2>まず取り組むこと</h2>` + bad.slice(0, 3).map(card).join("");
+  if (bad.length > 3) html += `<details class="more"><summary>ほか${bad.length - 3}件の改善ポイント</summary>${bad.slice(3).map((a, i) => card(a, i + 3)).join("")}</details>`;
+  if (good.length) html += `<div class="goodlist"><h3>できていること</h3>${good.map(a => `<div>✓ ${a.title}</div>`).join("")}</div>`;
+  $("adviceList").innerHTML = html;
 }
 
 /* ---------- モードB：Gemini ---------- */
@@ -644,7 +703,7 @@ function markdown(text) {
 
 async function askGemini(s, key) {
   const data = Object.fromEntries(Object.entries(s).map(([k, v]) => [k, typeof v === "number" ? Math.round(v * 100) / 100 : v]));
-  const prompt = `あなたは経験豊富な合唱指導者です。以下は合唱部の発声練習をマイク1本で録音して集計した数値です。
+  const prompt = `あなたは経験豊富な合唱強豪高校の合唱指導者であり、世界的な指揮者です。以下は合唱部の発声練習をマイク1本で録音して集計した数値です。
 指導者がその場で部員に伝えられる日本語のアドバイスを作ってください。
 構成：良い点（1〜2個）、改善点（優先順に最大3個、それぞれ原因の仮説と具体的な練習法）、次の1回で意識する一言。
 全体は600字程度。絵文字、前置き、大げさな称賛は使わず、部活の指導メモのような簡潔な文体にしてください。数値にない内容は断定せず、nullの項目には触れないでください。
